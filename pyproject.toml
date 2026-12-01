@@ -6,9 +6,9 @@ build-backend = "setuptools.build_meta"
 name = "refleak"
 description = "Find out what's still holding a reference to an object that should be dead."
 readme = "README.rst"
-license = {text = "BSD-3-Clause"}
+license = { text = "BSD-3-Clause" }
 maintainers = [
-  {name = "Eric Larson", email = "larson.eric.d@gmail.com"}
+  { name = "Eric Larson", email = "larson.eric.d@gmail.com" }
 ]
 requires-python = ">=3.10"
 dynamic = ["version"]
